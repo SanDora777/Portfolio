@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { assetPath } from "@/lib/assetPath";
 
 interface BrowserMockupProps {
   src: string;
@@ -39,7 +40,7 @@ export function BrowserMockup({
         </div>
         <div className="relative aspect-[16/10] overflow-hidden bg-black">
           <Image
-            src={src}
+            src={assetPath(src)}
             alt={alt}
             fill
             priority={priority}

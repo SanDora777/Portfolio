@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import Image from "next/image";
 import type { Project } from "@/data/portfolio";
+import { assetPath } from "@/lib/assetPath";
 
 interface ProjectCoverProps {
   project: Project;
@@ -11,7 +12,7 @@ interface ProjectCoverProps {
 }
 
 function getProjectIcon(project: Project) {
-  return project.icon ?? `/projects/${project.id}/icon.png`;
+  return assetPath(project.icon ?? `/projects/${project.id}/icon.png`);
 }
 
 function CoverBadges({
@@ -107,7 +108,7 @@ export function ProjectCover({ project, large = false, animated = true }: Projec
                 </div>
                 <div className="relative aspect-[16/10] overflow-hidden bg-black">
                   <Image
-                    src={project.coverImage}
+                    src={assetPath(project.coverImage)}
                     alt={project.title}
                     fill
                     className="object-cover object-top"
@@ -124,7 +125,7 @@ export function ProjectCover({ project, large = false, animated = true }: Projec
               >
                 <div className="relative aspect-[9/19.5] overflow-hidden rounded-[1rem]">
                   <Image
-                    src={project.coverImage}
+                    src={assetPath(project.coverImage)}
                     alt={project.title}
                     fill
                     className="object-cover object-top"

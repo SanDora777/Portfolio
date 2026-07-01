@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { assetPath } from "@/lib/assetPath";
 
 interface PhoneMockupProps {
   src: string;
@@ -31,7 +32,7 @@ export function PhoneMockup({
       >
         <div className="relative aspect-[9/19.5] overflow-hidden rounded-[1.35rem] bg-black">
           <Image
-            src={src}
+            src={assetPath(src)}
             alt={alt}
             fill
             priority={priority}

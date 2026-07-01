@@ -5,6 +5,7 @@ import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { PhoneMockup } from "./PhoneMockup";
 import { BrowserMockup } from "./BrowserMockup";
+import { assetPath } from "@/lib/assetPath";
 
 interface GalleryScreenshot {
   src: string;
@@ -80,7 +81,7 @@ export function ProjectGallery({
                   }`}
                 >
                   <Image
-                    src={shot.src}
+                    src={assetPath(shot.src)}
                     alt={shot.caption}
                     fill
                     className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
