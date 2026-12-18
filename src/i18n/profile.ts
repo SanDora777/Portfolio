@@ -45,7 +45,7 @@ export const profiles: Record<Locale, Profile> = {
   ru: {
     role: "Разработчик и мнемонист",
     heroLead:
-      "Мне 18. Я создаю мобильные приложения и сайты с той же концентрацией, с которой играю в шахматы и запоминаю тысячу знаков числа π.",
+      "Мне 18. Я создаю мобильные приложения и сайты с той же концентрацией, с которой играю в шахматы и тренируюсь в скоростном запоминании.",
     available: "Открыт к проектам и сотрудничеству",
     meta: ["Портфолио", "2026", "Flutter · Web · AI"],
     viewWork: "Мои работы",
@@ -55,14 +55,13 @@ export const profiles: Record<Locale, Profile> = {
     aboutTitle: ["Точность памяти.", "Скорость кода."],
     story: [
       "Я Никита, 18-летний разработчик, который превращает идеи в готовые продукты. Я спроектировал и выпустил шесть приложений на Flutter и премиальный сайт — от первого эскиза до релиза.",
-      "Я пришёл из мнемоники. Я запомнил 1000 знаков числа π и 146 статей Конституции, тренируюсь в скоростном запоминании чисел. Именно это вдохновило меня создать Mnemonik — собственное приложение для тренировки памяти.",
-      "Вне экрана я играю в шахматы и работаю в мебельном магазине, где каждый день общаюсь с людьми. Я легко нахожу контакт, и это помогает понимать, что на самом деле нужно пользователям.",
+      "Я занимаюсь мнемоникой, а точнее скоростным запоминанием. Именно это вдохновило меня создать Mnemonik — собственное приложение для тренировки памяти.",
+      "Вне экрана я играю в шахматы. Я легко нахожу контакт, и это помогает понимать, что на самом деле нужно пользователям.",
     ],
     stats: [
       { value: 18, label: "Лет" },
       { value: 7, label: "Проектов" },
       { value: 4, label: "Языка" },
-      { value: 1000, label: "Знаков π" },
     ],
     pathLabel: "02 — Путь",
     pathTitle: ["Откуда я иду,", "и куда."],
@@ -79,8 +78,8 @@ export const profiles: Record<Locale, Profile> = {
       },
       {
         when: "Сейчас",
-        title: "Свои приложения и продажи",
-        text: "Создаю собственные приложения и каждый день работаю с клиентами в мебельном магазине.",
+        title: "Независимый разработчик",
+        text: "Проектирую и создаю собственные приложения и сайты.",
       },
       {
         when: "Дальше",
@@ -103,13 +102,13 @@ export const profiles: Record<Locale, Profile> = {
       },
       {
         title: "Мнемоника",
-        value: "1000 знаков π",
-        text: "Скоростное запоминание чисел и текстов. 146 статей Конституции наизусть.",
+        value: "Быстрая память",
+        text: "Скоростное запоминание чисел и информации: ежедневная тренировка концентрации и внимания.",
       },
       {
         title: "Люди",
         value: "Лёгкий контакт",
-        text: "Ежедневная работа с клиентами научила слушать, объяснять и завоёвывать доверие.",
+        text: "Умею слушать, понятно объяснять и быстро завоёвывать доверие.",
       },
     ],
     languagesLabel: "Языки",
@@ -128,7 +127,7 @@ export const profiles: Record<Locale, Profile> = {
   en: {
     role: "Developer & memory athlete",
     heroLead:
-      "I'm 18. I build mobile apps and websites with the same focus I bring to the chessboard and to memorizing a thousand digits of π.",
+      "I'm 18. I build mobile apps and websites with the same focus I bring to the chessboard and to speed memorization.",
     available: "Open to projects & collaboration",
     meta: ["Portfolio", "2026", "Flutter · Web · AI"],
     viewWork: "Selected work",
@@ -138,14 +137,13 @@ export const profiles: Record<Locale, Profile> = {
     aboutTitle: ["Precision of memory.", "Speed of code."],
     story: [
       "I'm Nikita, an 18-year-old developer who turns ideas into finished products. I've designed and shipped six Flutter apps and a premium website, from the first sketch to release.",
-      "I come from memory sports. I memorized 1,000 digits of π and 146 articles of the Constitution, and I train speed memorization of numbers. That discipline inspired Mnemonik, my own app for training memory.",
-      "Away from the screen I play chess and work in a furniture store, where I talk to people every day. I connect with people easily, and that helps me understand what users actually need.",
+      "I'm into mnemonics, specifically speed memorization. That discipline inspired Mnemonik, my own app for training memory.",
+      "Away from the screen I play chess. I connect with people easily, and that helps me understand what users actually need.",
     ],
     stats: [
       { value: 18, label: "Years old" },
       { value: 7, label: "Projects shipped" },
       { value: 4, label: "Languages" },
-      { value: 1000, label: "Digits of π" },
     ],
     pathLabel: "02 — Path",
     pathTitle: ["Where I come from,", "where I'm going."],
@@ -162,8 +160,8 @@ export const profiles: Record<Locale, Profile> = {
       },
       {
         when: "Now",
-        title: "Independent developer & retail",
-        text: "Building my own apps while working with customers every day in a furniture store.",
+        title: "Independent developer",
+        text: "Designing and building my own apps and websites.",
       },
       {
         when: "Next",
@@ -186,13 +184,13 @@ export const profiles: Record<Locale, Profile> = {
       },
       {
         title: "Mnemonics",
-        value: "1,000 digits of π",
-        text: "Speed memorization of numbers and texts. 146 articles of the Constitution learned by heart.",
+        value: "Speed memory",
+        text: "Speed memorization of numbers and information: a daily workout for focus and attention.",
       },
       {
         title: "People",
         value: "Easy contact",
-        text: "Daily work with customers taught me to listen, explain and earn trust.",
+        text: "I listen, explain clearly and build trust quickly.",
       },
     ],
     languagesLabel: "Languages",
@@ -212,7 +210,7 @@ export const profiles: Record<Locale, Profile> = {
   de: {
     role: "Entwickler & Gedächtnissportler",
     heroLead:
-      "Ich bin 18. Ich entwickle Mobile Apps und Websites mit demselben Fokus, den ich am Schachbrett habe und beim Merken von tausend Nachkommastellen von π.",
+      "Ich bin 18. Ich entwickle Mobile Apps und Websites mit demselben Fokus, den ich am Schachbrett und beim Schnellmerken habe.",
     available: "Offen für Projekte & Zusammenarbeit",
     meta: ["Portfolio", "2026", "Flutter · Web · KI"],
     viewWork: "Ausgewählte Arbeiten",
@@ -222,14 +220,13 @@ export const profiles: Record<Locale, Profile> = {
     aboutTitle: ["Präzision des Gedächtnisses.", "Tempo im Code."],
     story: [
       "Ich bin Nikita, ein 18-jähriger Entwickler, der Ideen in fertige Produkte verwandelt. Ich habe sechs Flutter-Apps und eine Premium-Website konzipiert und veröffentlicht, von der ersten Skizze bis zum Release.",
-      "Ich komme aus dem Gedächtnissport. Ich habe 1.000 Nachkommastellen von π und 146 Artikel der Verfassung auswendig gelernt und trainiere das schnelle Merken von Zahlen. Diese Disziplin hat mich zu Mnemonik inspiriert, meiner eigenen App für Gedächtnistraining.",
-      "Abseits des Bildschirms spiele ich Schach und arbeite in einem Möbelhaus, wo ich täglich mit Menschen spreche. Ich finde leicht Kontakt zu Menschen, und das hilft mir zu verstehen, was Nutzer wirklich brauchen.",
+      "Ich beschäftige mich mit Mnemotechnik, genauer gesagt mit Schnellmerken. Diese Disziplin hat mich zu Mnemonik inspiriert, meiner eigenen App für Gedächtnistraining.",
+      "Abseits des Bildschirms spiele ich Schach. Ich finde leicht Kontakt zu Menschen, und das hilft mir zu verstehen, was Nutzer wirklich brauchen.",
     ],
     stats: [
       { value: 18, label: "Jahre alt" },
       { value: 7, label: "Projekte" },
       { value: 4, label: "Sprachen" },
-      { value: 1000, label: "Stellen von π" },
     ],
     pathLabel: "02 — Weg",
     pathTitle: ["Woher ich komme,", "wohin ich gehe."],
@@ -246,8 +243,8 @@ export const profiles: Record<Locale, Profile> = {
       },
       {
         when: "Jetzt",
-        title: "Eigene Apps & Einzelhandel",
-        text: "Ich entwickle eigene Apps und arbeite täglich mit Kunden in einem Möbelhaus.",
+        title: "Unabhängiger Entwickler",
+        text: "Ich konzipiere und entwickle eigene Apps und Websites.",
       },
       {
         when: "Als Nächstes",
@@ -270,13 +267,13 @@ export const profiles: Record<Locale, Profile> = {
       },
       {
         title: "Mnemotechnik",
-        value: "1.000 Stellen von π",
-        text: "Schnelles Merken von Zahlen und Texten. 146 Artikel der Verfassung auswendig gelernt.",
+        value: "Schnellmerken",
+        text: "Schnelles Merken von Zahlen und Informationen: tägliches Training für Fokus und Aufmerksamkeit.",
       },
       {
         title: "Menschen",
         value: "Leichter Kontakt",
-        text: "Die tägliche Arbeit mit Kunden hat mich gelehrt, zuzuhören, zu erklären und Vertrauen zu gewinnen.",
+        text: "Ich höre zu, erkläre klar und gewinne schnell Vertrauen.",
       },
     ],
     languagesLabel: "Sprachen",
@@ -296,7 +293,7 @@ export const profiles: Record<Locale, Profile> = {
   uk: {
     role: "Розробник і мнемоніст",
     heroLead:
-      "Мені 18. Я створюю мобільні застосунки та сайти з тією ж концентрацією, з якою граю в шахи та запам'ятовую тисячу знаків числа π.",
+      "Мені 18. Я створюю мобільні застосунки та сайти з тією ж концентрацією, з якою граю в шахи та тренуюся у швидкісному запам'ятовуванні.",
     available: "Відкритий до проєктів і співпраці",
     meta: ["Портфоліо", "2026", "Flutter · Web · AI"],
     viewWork: "Мої роботи",
@@ -306,14 +303,13 @@ export const profiles: Record<Locale, Profile> = {
     aboutTitle: ["Точність пам'яті.", "Швидкість коду."],
     story: [
       "Я Нікіта, 18-річний розробник, який перетворює ідеї на готові продукти. Я спроєктував і випустив шість застосунків на Flutter та преміальний сайт, від першого ескізу до релізу.",
-      "Я прийшов із мнемоніки. Я запам'ятав 1000 знаків числа π і 146 статей Конституції, тренуюся у швидкісному запам'ятовуванні чисел. Саме це надихнуло мене створити Mnemonik, власний застосунок для тренування пам'яті.",
-      "Поза екраном я граю в шахи та працюю в меблевому магазині, де щодня спілкуюся з людьми. Я легко знаходжу контакт, і це допомагає розуміти, що насправді потрібно користувачам.",
+      "Я займаюся мнемонікою, а точніше швидкісним запам'ятовуванням. Саме це надихнуло мене створити Mnemonik, власний застосунок для тренування пам'яті.",
+      "Поза екраном я граю в шахи. Я легко знаходжу контакт, і це допомагає розуміти, що насправді потрібно користувачам.",
     ],
     stats: [
       { value: 18, label: "Років" },
       { value: 7, label: "Проєктів" },
       { value: 4, label: "Мови" },
-      { value: 1000, label: "Знаків π" },
     ],
     pathLabel: "02 — Шлях",
     pathTitle: ["Звідки я йду,", "і куди."],
@@ -330,8 +326,8 @@ export const profiles: Record<Locale, Profile> = {
       },
       {
         when: "Зараз",
-        title: "Власні застосунки та продажі",
-        text: "Створюю власні застосунки та щодня працюю з клієнтами в меблевому магазині.",
+        title: "Незалежний розробник",
+        text: "Проєктую та створюю власні застосунки й сайти.",
       },
       {
         when: "Далі",
@@ -354,13 +350,13 @@ export const profiles: Record<Locale, Profile> = {
       },
       {
         title: "Мнемоніка",
-        value: "1000 знаків π",
-        text: "Швидкісне запам'ятовування чисел і текстів. 146 статей Конституції напам'ять.",
+        value: "Швидка пам'ять",
+        text: "Швидкісне запам'ятовування чисел та інформації: щоденне тренування концентрації та уваги.",
       },
       {
         title: "Люди",
         value: "Легкий контакт",
-        text: "Щоденна робота з клієнтами навчила слухати, пояснювати та здобувати довіру.",
+        text: "Вмію слухати, зрозуміло пояснювати й швидко здобувати довіру.",
       },
     ],
     languagesLabel: "Мови",

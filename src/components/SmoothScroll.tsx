@@ -32,7 +32,7 @@ function AnchorScrollHandler() {
 
       if (href === "#") {
         event.preventDefault();
-        lenis.scrollTo(0, { duration: 1.2 });
+        lenis.scrollTo(0, { duration: 1.2, force: true });
         return;
       }
 
@@ -42,7 +42,7 @@ function AnchorScrollHandler() {
       if (!target) return;
 
       event.preventDefault();
-      lenis.scrollTo(target, { offset: HEADER_OFFSET, duration: 1.4 });
+      lenis.scrollTo(target, { offset: HEADER_OFFSET, duration: 1.4, force: true });
     };
 
     document.addEventListener("click", handleClick);

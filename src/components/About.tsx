@@ -41,7 +41,7 @@ export function SectionHead({ label, title }: { label: string; title: [string, s
 function Counter({ value }: { value: number }) {
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, margin: "-60px" });
-  const [n, setN] = useState(0);
+  const [n, setN] = useState(value);
 
   useEffect(() => {
     if (!inView) return;
@@ -86,7 +86,7 @@ export function About() {
           </div>
         </div>
 
-        <div className="mt-24 grid grid-cols-2 border-t border-white/10 md:grid-cols-4">
+        <div className="mt-24 grid grid-cols-3 border-t border-white/10">
           {p.stats.map((s, i) => (
             <motion.div
               key={s.label}
@@ -94,7 +94,7 @@ export function About() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.9, delay: i * 0.08, ease }}
-              className="border-b border-white/10 py-8 pr-4 md:border-b-0 md:border-r md:px-6 md:first:pl-0 md:last:border-r-0"
+              className="border-r border-white/10 py-8 pl-4 first:pl-0 last:border-r-0 md:pl-6"
             >
               <div className="text-5xl font-medium tracking-[-0.04em] md:text-6xl">
                 <Counter value={s.value} />

@@ -45,14 +45,14 @@ export function Header() {
   }, [open, lenis]);
 
   const langs = (
-    <div className="flex items-center gap-1 font-mono text-[11px] tracking-[0.15em]">
+    <div className="flex items-center gap-1 font-mono text-xs tracking-[0.15em]">
       {locales.map((l, i) => (
         <span key={l} className="flex items-center">
           {i > 0 && <span className="mx-1.5 text-white/20">/</span>}
           <button
             type="button"
             onClick={() => setLocale(l)}
-            className={`transition-colors ${
+            className={`px-1 py-2 transition-colors ${
               settings.locale === l ? "text-foreground" : "text-muted hover:text-foreground"
             }`}
           >
@@ -97,7 +97,7 @@ export function Header() {
             type="button"
             aria-label={t.a11y.toggleMenu}
             onClick={() => setOpen((o) => !o)}
-            className="relative z-[70] flex h-11 w-11 flex-col items-center justify-center gap-1.5 md:hidden"
+            className="relative flex h-11 w-11 flex-col items-center justify-center gap-1.5 md:hidden"
           >
             <span className={`h-px w-6 bg-foreground transition-transform duration-500 ${open ? "translate-y-[3.5px] rotate-45" : ""}`} />
             <span className={`h-px w-6 bg-foreground transition-transform duration-500 ${open ? "-translate-y-[3.5px] -rotate-45" : ""}`} />
@@ -112,7 +112,7 @@ export function Header() {
             animate={{ clipPath: "inset(0 0 0% 0)" }}
             exit={{ clipPath: "inset(0 0 100% 0)" }}
             transition={{ duration: 0.7, ease: [0.76, 0, 0.24, 1] }}
-            className="fixed inset-0 z-[60] flex flex-col justify-between bg-background px-6 pt-28 pb-10 md:hidden"
+            className="fixed inset-0 z-40 flex flex-col justify-between bg-background px-6 pt-28 pb-10 md:hidden"
           >
             <nav className="flex flex-col gap-2">
               {navLinks.map((link, i) => (
