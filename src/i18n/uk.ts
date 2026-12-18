@@ -136,7 +136,7 @@ const autohaus: Translations["projects"]["items"]["autohaus"] = {
 
 export const uk: Translations = {
   meta: {
-    title: "Нікіта Лукін · веб- і мобільний розробник",
+    title: "Нікіта Лукін · розробник і мнемоніст",
     description:
       "Портфоліо Нікіти Лукіна, веб- і мобільний розробник, який створює сайти, Flutter-застосунки та цифрові продукти з AI.",
   },
@@ -225,6 +225,7 @@ export const uk: Translations = {
       en: "English",
       de: "Deutsch",
       uk: "Українська",
+      ru: "Русский",
     },
   },
   a11y: {

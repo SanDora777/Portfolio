@@ -29,9 +29,9 @@ export function ProjectCard({ project, index, large = false }: ProjectCardProps)
     >
       <Link
         href={`/projects/${project.id}`}
-        className="card-luxury group block overflow-hidden rounded-2xl border border-border bg-surface hover:border-accent/30"
+        className="card-luxury group block overflow-hidden rounded-sm border border-white/[0.07] bg-surface hover:border-white/20"
       >
-        <ProjectCover project={project} large={large} />
+        <div className="grayscale transition-[filter] duration-700 group-hover:grayscale-0"><ProjectCover project={project} large={large} /></div>
 
         <div className={`relative p-6 ${large ? "md:p-8" : ""}`}>
           <div
@@ -52,8 +52,8 @@ export function ProjectCard({ project, index, large = false }: ProjectCardProps)
                 </h3>
               </div>
               <div
-                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-border transition-all duration-300 group-hover:border-accent/50 group-hover:bg-accent/10"
-                style={{ color: project.color }}
+                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-border transition-all duration-300 group-hover:border-white group-hover:bg-white group-hover:text-background"
+                
               >
                 <ArrowUpRight
                   size={18}

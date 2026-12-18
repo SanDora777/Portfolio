@@ -21,17 +21,18 @@ export const accentThemes: Record<
   AccentTheme,
   { accent: string; accentSoft: string }
 > = {
-  purple: { accent: "#a78bfa", accentSoft: "#7c3aed" },
-  red: { accent: "#f87171", accentSoft: "#dc2626" },
-  blue: { accent: "#60a5fa", accentSoft: "#2563eb" },
-  green: { accent: "#4ade80", accentSoft: "#16a34a" },
+  purple: { accent: "#f5f5f5", accentSoft: "#737373" },
+  red: { accent: "#f5f5f5", accentSoft: "#737373" },
+  blue: { accent: "#f5f5f5", accentSoft: "#737373" },
+  green: { accent: "#f5f5f5", accentSoft: "#737373" },
 };
 
 export function applySiteSettings({ mode, accent, locale }: SiteSettings) {
   const root = document.documentElement;
   const theme = accentThemes[accent];
 
-  root.classList.toggle("light", mode === "light");
+  void mode;
+  root.classList.remove("light");
   root.dataset.accent = accent;
   root.lang = locale;
   root.style.setProperty("--color-accent", theme.accent);

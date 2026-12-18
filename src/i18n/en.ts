@@ -135,7 +135,7 @@ const autohaus: Translations["projects"]["items"]["autohaus"] = {
 
 export const en: Translations = {
   meta: {
-    title: "Nikita Lukin · Web & Mobile Developer",
+    title: "Nikita Lukin · Developer & Memory Athlete",
     description:
       "Portfolio of Nikita Lukin, web and mobile developer building websites, Flutter apps, and AI-enhanced digital products.",
   },
@@ -224,6 +224,7 @@ export const en: Translations = {
       en: "English",
       de: "Deutsch",
       uk: "Українська",
+      ru: "Русский",
     },
   },
   a11y: {

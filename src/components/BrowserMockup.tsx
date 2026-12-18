@@ -14,7 +14,7 @@ interface BrowserMockupProps {
 export function BrowserMockup({
   src,
   alt,
-  accentColor = "#a78bfa",
+  accentColor = "#d4d4d4",
   className = "",
   priority = false,
 }: BrowserMockupProps) {

@@ -1,26 +1,19 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { useCallback, useEffect, useRef, useState } from "react";
-import { Menu, Settings, X } from "lucide-react";
+import { AnimatePresence, motion } from "framer-motion";
+import { useCallback, useEffect, useState } from "react";
 import type Lenis from "lenis";
 import { useLenis } from "@/components/SmoothScroll";
 import { useTheme } from "@/context/ThemeContext";
-import { SettingsPanel } from "@/components/SettingsPanel";
+import { locales } from "@/i18n";
+
+const langLabel = { ru: "RU", uk: "UA", de: "DE", en: "EN" } as const;
 
 export function Header() {
-  const { t } = useTheme();
+  const { t, settings, setLocale } = useTheme();
   const [scrolled, setScrolled] = useState(false);
-  const [mobileOpen, setMobileOpen] = useState(false);
-  const [settingsOpen, setSettingsOpen] = useState(false);
-  const settingsAnchorRef = useRef<HTMLDivElement>(null);
+  const [open, setOpen] = useState(false);
   const lenis = useLenis();
-
-  const closeSettings = useCallback(() => setSettingsOpen(false), []);
-  const toggleSettings = useCallback(() => {
-    setSettingsOpen((open) => !open);
-    setMobileOpen(false);
-  }, []);
 
   const navLinks = [
     { href: "#about", label: t.nav.about },
@@ -30,127 +23,117 @@ export function Header() {
 
   useLenis(
     useCallback((instance: Lenis) => {
-      setScrolled(instance.scroll > 20);
+      setScrolled(instance.scroll > 40);
     }, []),
   );
 
   useEffect(() => {
     if (lenis) return;
-
-    const onScroll = () => setScrolled(window.scrollY > 20);
+    const onScroll = () => setScrolled(window.scrollY > 40);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, [lenis]);
 
   useEffect(() => {
-    if (!lenis) return;
-    const shouldLock = mobileOpen || settingsOpen;
-    if (shouldLock) {
-      lenis.stop();
-    } else {
-      lenis.start();
-    }
-  }, [mobileOpen, settingsOpen, lenis]);
-
-  useEffect(() => {
-    const shouldLock = mobileOpen || settingsOpen;
-    document.body.style.overflow = shouldLock ? "hidden" : "";
+    if (open) lenis?.stop();
+    else lenis?.start();
+    document.body.style.overflow = open ? "hidden" : "";
     return () => {
       document.body.style.overflow = "";
     };
-  }, [mobileOpen, settingsOpen]);
+  }, [open, lenis]);
+
+  const langs = (
+    <div className="flex items-center gap-1 font-mono text-[11px] tracking-[0.15em]">
+      {locales.map((l, i) => (
+        <span key={l} className="flex items-center">
+          {i > 0 && <span className="mx-1.5 text-white/20">/</span>}
+          <button
+            type="button"
+            onClick={() => setLocale(l)}
+            className={`transition-colors ${
+              settings.locale === l ? "text-foreground" : "text-muted hover:text-foreground"
+            }`}
+          >
+            {langLabel[l]}
+          </button>
+        </span>
+      ))}
+    </div>
+  );
 
   return (
-    <motion.header
-      initial={{ y: -20, opacity: 0 }}
-      animate={{ y: 0, opacity: 1 }}
-      transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-      className={`fixed top-0 left-0 right-0 z-50 transition-[background-color,backdrop-filter,border-color,box-shadow] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
-        scrolled
-          ? "border-b border-border bg-background/75 shadow-[0_8px_32px_rgba(0,0,0,0.12)] backdrop-blur-2xl"
-          : "bg-transparent"
-      }`}
-    >
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-        <a
-          href="#"
-          className="font-mono text-sm tracking-wider text-foreground transition-colors duration-300 hover:text-accent"
-        >
-          NL<span className="text-accent">.</span>
-        </a>
+    <>
+      <motion.header
+        initial={{ y: -20, opacity: 0 }}
+        animate={{ y: 0, opacity: 1 }}
+        transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-700 ${
+          scrolled ? "border-b border-white/[0.06] bg-background/70 backdrop-blur-xl" : ""
+        }`}
+      >
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 md:px-10">
+          <a href="#" className="text-sm font-medium tracking-[-0.01em]">
+            Nikita Lukin<span className="text-muted">®</span>
+          </a>
 
-        <div className="flex items-center gap-2 md:gap-4">
-          <nav className="hidden items-center gap-8 md:flex">
-            {navLinks.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                className="nav-link-luxury text-sm text-muted hover:text-foreground"
-              >
-                {link.label}
-              </a>
-            ))}
-          </nav>
-
-          <div ref={settingsAnchorRef} className="relative">
-            <button
-              type="button"
-              onClick={toggleSettings}
-              aria-label={t.settings.open}
-              aria-expanded={settingsOpen}
-              className="flex h-11 w-11 items-center justify-center rounded-full border border-border text-muted transition-all duration-300 hover:border-accent/50 hover:text-foreground active:scale-95 md:h-9 md:w-9"
-            >
-              <Settings size={16} />
-            </button>
-            <SettingsPanel
-              open={settingsOpen}
-              onClose={closeSettings}
-              anchorRef={settingsAnchorRef}
-            />
+          <div className="hidden items-center gap-10 md:flex">
+            <nav className="flex items-center gap-8">
+              {navLinks.map((link) => (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  className="link-underline text-sm text-muted transition-colors hover:text-foreground"
+                >
+                  {link.label}
+                </a>
+              ))}
+            </nav>
+            {langs}
           </div>
 
           <button
             type="button"
             aria-label={t.a11y.toggleMenu}
-            className="flex h-11 w-11 items-center justify-center rounded-lg text-foreground transition-colors duration-300 hover:bg-surface active:bg-surface md:hidden"
-            onClick={() => {
-              setMobileOpen((open) => !open);
-              setSettingsOpen(false);
-            }}
+            onClick={() => setOpen((o) => !o)}
+            className="relative z-[70] flex h-11 w-11 flex-col items-center justify-center gap-1.5 md:hidden"
           >
-            {mobileOpen ? <X size={20} /> : <Menu size={20} />}
+            <span className={`h-px w-6 bg-foreground transition-transform duration-500 ${open ? "translate-y-[3.5px] rotate-45" : ""}`} />
+            <span className={`h-px w-6 bg-foreground transition-transform duration-500 ${open ? "-translate-y-[3.5px] -rotate-45" : ""}`} />
           </button>
         </div>
-      </div>
+      </motion.header>
 
-      <motion.div
-        initial={false}
-        animate={mobileOpen ? { height: "auto", opacity: 1 } : { height: 0, opacity: 0 }}
-        transition={{
-          duration: mobileOpen ? 0.35 : 0.2,
-          ease: [0.22, 1, 0.36, 1],
-        }}
-        className={`overflow-hidden border-b border-border bg-background/95 backdrop-blur-2xl md:hidden ${
-          mobileOpen ? "pointer-events-auto" : "pointer-events-none"
-        }`}
-      >
-        <nav className="flex flex-col gap-1 px-6 py-4">
-          {navLinks.map((link, i) => (
-            <motion.a
-              key={link.href}
-              href={link.href}
-              onClick={() => setMobileOpen(false)}
-              initial={false}
-              animate={mobileOpen ? { opacity: 1, x: 0 } : { opacity: 0, x: -8 }}
-              transition={{ delay: mobileOpen ? i * 0.05 : 0, duration: 0.3 }}
-              className="min-h-11 rounded-lg px-3 py-2.5 text-sm text-muted transition-colors duration-300 hover:bg-surface hover:text-foreground active:bg-surface active:text-foreground"
-            >
-              {link.label}
-            </motion.a>
-          ))}
-        </nav>
-      </motion.div>
-    </motion.header>
+      <AnimatePresence>
+        {open && (
+          <motion.div
+            initial={{ clipPath: "inset(0 0 100% 0)" }}
+            animate={{ clipPath: "inset(0 0 0% 0)" }}
+            exit={{ clipPath: "inset(0 0 100% 0)" }}
+            transition={{ duration: 0.7, ease: [0.76, 0, 0.24, 1] }}
+            className="fixed inset-0 z-[60] flex flex-col justify-between bg-background px-6 pt-28 pb-10 md:hidden"
+          >
+            <nav className="flex flex-col gap-2">
+              {navLinks.map((link, i) => (
+                <span key={link.href} className="overflow-hidden">
+                  <motion.a
+                    href={link.href}
+                    onClick={() => setOpen(false)}
+                    initial={{ y: "100%" }}
+                    animate={{ y: 0 }}
+                    transition={{ delay: 0.25 + i * 0.07, duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+                    className="block text-5xl font-medium tracking-[-0.04em]"
+                  >
+                    {link.label}
+                  </motion.a>
+                </span>
+              ))}
+            </nav>
+            {langs}
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </>
   );
 }

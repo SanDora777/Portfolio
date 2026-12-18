@@ -1,4 +1,4 @@
-export type Locale = "en" | "de" | "uk";
+export type Locale = "ru" | "uk" | "de" | "en";
 
 export interface ProjectTranslation {
   description: string;
@@ -85,6 +85,7 @@ export interface Translations {
       en: string;
       de: string;
       uk: string;
+      ru: string;
     };
   };
   a11y: {

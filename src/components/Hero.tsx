@@ -1,126 +1,109 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { useCallback, useState } from "react";
-import { ArrowDown } from "lucide-react";
-import type Lenis from "lenis";
-import { useLenis } from "@/components/SmoothScroll";
-import { siteConfig } from "@/data/portfolio";
+import { motion, useScroll, useTransform } from "framer-motion";
+import { useRef } from "react";
+import { ArrowDownRight } from "lucide-react";
 import { useTheme } from "@/context/ThemeContext";
+import { profiles } from "@/i18n/profile";
+import { assetPath } from "@/lib/assetPath";
 
-function ParallaxOrb({
-  className,
-  style,
-  speed = 0.15,
-  animationDelay,
-}: {
-  className: string;
-  style: React.CSSProperties;
-  speed?: number;
-  animationDelay?: string;
-}) {
-  const [offset, setOffset] = useState(0);
+const ease = [0.22, 1, 0.36, 1] as const;
 
-  useLenis(
-    useCallback(
-      (lenis: Lenis) => {
-        setOffset(lenis.scroll * speed);
-      },
-      [speed],
-    ),
-  );
-
+function RevealLine({ children, delay }: { children: React.ReactNode; delay: number }) {
   return (
-    <div
-      className={className}
-      style={{
-        ...style,
-        transform: `translateY(${-offset}px)`,
-        animationDelay,
-      }}
-    />
+    <span className="block overflow-hidden pb-[0.08em]">
+      <motion.span
+        className="block"
+        initial={{ y: "110%" }}
+        animate={{ y: "0%" }}
+        transition={{ duration: 1.2, delay, ease }}
+      >
+        {children}
+      </motion.span>
+    </span>
   );
 }
 
 export function Hero() {
-  const { t } = useTheme();
+  const { settings } = useTheme();
+  const p = profiles[settings.locale];
+  const ref = useRef<HTMLElement>(null);
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
+  const imgY = useTransform(scrollYProgress, [0, 1], ["0%", "18%"]);
+  const imgScale = useTransform(scrollYProgress, [0, 1], [1.05, 1.18]);
+  const textY = useTransform(scrollYProgress, [0, 1], ["0%", "-30%"]);
+  const fade = useTransform(scrollYProgress, [0, 0.7], [1, 0]);
 
   return (
-    <section className="relative flex min-h-dvh items-center justify-center overflow-hidden px-6 pb-20">
-      <div className="grid-bg absolute inset-0" />
-      <div className="noise-overlay" />
+    <section
+      ref={ref}
+      className="relative flex min-h-dvh flex-col overflow-hidden px-6 pt-28 pb-10 md:px-10"
+    >
+      <motion.div
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 1, delay: 0.2 }}
+        className="relative z-10 mx-auto flex w-full max-w-7xl items-center justify-between font-mono text-[11px] tracking-[0.25em] text-muted uppercase"
+      >
+        {p.meta.map((m) => (
+          <span key={m} className="hidden first:inline sm:inline">
+            {m}
+          </span>
+        ))}
+      </motion.div>
 
-      <ParallaxOrb
-        className="glow-orb animate-float -top-32 left-1/4 h-96 w-96 opacity-30"
-        style={{
-          background: "radial-gradient(circle, var(--color-accent-soft) 0%, transparent 70%)",
-        }}
-        speed={0.12}
-      />
-      <ParallaxOrb
-        className="glow-orb animate-float -right-20 top-1/3 h-72 w-72 opacity-20 animate-glow-pulse"
-        style={{
-          background: "radial-gradient(circle, var(--color-accent) 0%, transparent 70%)",
-        }}
-        speed={0.08}
-        animationDelay="3s"
-      />
+      <div className="relative mx-auto grid w-full max-w-7xl flex-1 items-center gap-10 py-10 md:grid-cols-12">
+        <motion.div style={{ y: textY, opacity: fade }} className="relative z-10 md:col-span-7">
+          <h1 className="text-[18vw] leading-[0.85] font-medium tracking-[-0.05em] text-foreground md:text-[10.5vw] xl:text-[9.5rem]">
+            <RevealLine delay={0.3}>Nikita</RevealLine>
+            <RevealLine delay={0.42}>
+              <span className="font-serif-display italic text-white/60">Lukin</span>
+            </RevealLine>
+          </h1>
 
-      <div className="relative z-10 mx-auto max-w-4xl text-center">
-        <motion.p
-          initial={{ opacity: 0, y: 24 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-          className="mb-4 font-mono text-sm tracking-widest text-accent uppercase"
-        >
-          {t.hero.label}
-        </motion.p>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 1, delay: 0.9, ease }}
+            className="mt-10 max-w-md"
+          >
+            <p className="mb-3 font-mono text-xs tracking-[0.2em] text-foreground uppercase">
+              {p.role}
+            </p>
+            <p className="text-base leading-relaxed text-muted md:text-lg">{p.heroLead}</p>
 
-        <motion.h1
-          initial={{ opacity: 0, y: 36 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-          className="mb-6 text-5xl font-semibold tracking-tight sm:text-6xl md:text-7xl lg:text-8xl"
-        >
-          <span className="gradient-text">{siteConfig.name}</span>
-        </motion.h1>
-
-        <motion.p
-          initial={{ opacity: 0, y: 24 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.35, ease: [0.22, 1, 0.36, 1] }}
-          className="mb-3 text-xl text-foreground sm:text-2xl"
-        >
-          {t.site.role}
-        </motion.p>
-
-        <motion.p
-          initial={{ opacity: 0, y: 24 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.45, ease: [0.22, 1, 0.36, 1] }}
-          className="mx-auto mb-10 max-w-lg text-base text-muted sm:text-lg"
-        >
-          {t.site.tagline}
-        </motion.p>
+            <div className="mt-8 flex flex-wrap items-center gap-3">
+              <a href="#projects" className="btn-mono btn-mono-solid">
+                {p.viewWork}
+                <ArrowDownRight size={16} />
+              </a>
+              <a href="#contact" className="btn-mono btn-mono-ghost">
+                {p.contactMe}
+              </a>
+            </div>
+          </motion.div>
+        </motion.div>
 
         <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.55, ease: [0.22, 1, 0.36, 1] }}
-          className="flex flex-col items-center justify-center gap-4 sm:flex-row"
+          initial={{ clipPath: "inset(100% 0% 0% 0%)" }}
+          animate={{ clipPath: "inset(0% 0% 0% 0%)" }}
+          transition={{ duration: 1.6, delay: 0.2, ease }}
+          className="relative aspect-[4/5] w-full overflow-hidden rounded-sm md:col-span-5"
         >
-          <a
-            href="#projects"
-            className="btn-luxury group relative overflow-hidden rounded-full bg-accent px-8 py-3 text-sm font-medium text-background accent-glow-sm"
-          >
-            {t.hero.viewWork}
-          </a>
-          <a
-            href="#contact"
-            className="btn-luxury btn-luxury-outline rounded-full border border-border px-8 py-3 text-sm text-foreground transition-all hover:bg-surface"
-          >
-            {t.hero.contactMe}
-          </a>
+          <motion.img
+            src={assetPath("/me.jpg")}
+            alt="Nikita Lukin"
+            style={{ y: imgY, scale: imgScale }}
+            className="absolute inset-0 h-full w-full object-cover object-[60%_center] grayscale contrast-[1.15] brightness-90"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-80" />
+          <div className="absolute bottom-5 left-5 flex items-center gap-2.5 font-mono text-[11px] tracking-[0.18em] text-foreground uppercase">
+            <span className="relative flex h-2 w-2">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-white opacity-60" />
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-white" />
+            </span>
+            {p.available}
+          </div>
         </motion.div>
       </div>
 
@@ -128,16 +111,17 @@ export function Hero() {
         href="#about"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
-        transition={{ delay: 1.2, duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-        className="absolute bottom-10 left-1/2 -translate-x-1/2 text-muted transition-colors duration-300 hover:text-foreground"
-        aria-label={t.hero.scrollToAbout}
+        transition={{ delay: 1.6, duration: 1 }}
+        className="relative z-10 mx-auto flex w-full max-w-7xl items-center gap-4 font-mono text-[11px] tracking-[0.25em] text-muted uppercase transition-colors hover:text-foreground"
       >
-        <motion.div
-          animate={{ y: [0, 10, 0] }}
-          transition={{ repeat: Infinity, duration: 2.4, ease: [0.45, 0, 0.55, 1] }}
-        >
-          <ArrowDown size={20} />
-        </motion.div>
+        <span className="relative h-10 w-px overflow-hidden bg-white/10">
+          <motion.span
+            className="absolute left-0 top-0 h-1/2 w-px bg-white"
+            animate={{ y: ["-100%", "200%"] }}
+            transition={{ repeat: Infinity, duration: 1.8, ease: "easeInOut" }}
+          />
+        </span>
+        {p.scroll}
       </motion.a>
     </section>
   );
