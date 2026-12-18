@@ -29,8 +29,8 @@ export function Hero() {
   const p = profiles[settings.locale];
   const ref = useRef<HTMLElement>(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
-  const imgY = useTransform(scrollYProgress, [0, 1], ["0%", "18%"]);
-  const imgScale = useTransform(scrollYProgress, [0, 1], [1.05, 1.18]);
+  const imgY = useTransform(scrollYProgress, [0, 1], ["0%", "0%"]);
+  const imgScale = useTransform(scrollYProgress, [0, 1], [1, 1.08]);
   const textY = useTransform(scrollYProgress, [0, 1], ["0%", "-30%"]);
   const fade = useTransform(scrollYProgress, [0, 0.7], [1, 0]);
 
@@ -88,13 +88,13 @@ export function Hero() {
           initial={{ clipPath: "inset(100% 0% 0% 0%)" }}
           animate={{ clipPath: "inset(0% 0% 0% 0%)" }}
           transition={{ duration: 1.6, delay: 0.2, ease }}
-          className="relative aspect-[4/5] w-full overflow-hidden rounded-sm md:col-span-5"
+          className="relative mx-auto aspect-square w-full max-w-[340px] overflow-hidden rounded-sm md:col-span-5 md:max-w-[460px]"
         >
           <motion.img
             src={assetPath("/me.jpg")}
             alt="Nikita Lukin"
             style={{ y: imgY, scale: imgScale }}
-            className="absolute inset-0 h-full w-full object-cover object-[60%_center] grayscale contrast-[1.15] brightness-90"
+            className="absolute inset-0 h-full w-full object-cover object-center grayscale contrast-[1.15] brightness-90"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-80" />
           <div className="absolute bottom-5 left-5 flex items-center gap-2.5 font-mono text-[11px] tracking-[0.18em] text-foreground uppercase">
