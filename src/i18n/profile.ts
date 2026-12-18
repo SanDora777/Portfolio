@@ -51,18 +51,18 @@ export const profiles: Record<Locale, Profile> = {
     viewWork: "Мои работы",
     contactMe: "Связаться",
     scroll: "Листайте",
-    aboutLabel: "01 — Обо мне",
+    aboutLabel: "01 / Обо мне",
     aboutTitle: ["Точность памяти.", "Скорость кода."],
     story: [
-      "Я Никита, 18-летний разработчик, который превращает идеи в готовые продукты. Я проектирую и создаю мобильные приложения на Flutter, а также сайты — от первого эскиза до релиза.",
-      "Я занимаюсь мнемоникой, а точнее скоростным запоминанием. Именно это вдохновило меня создать Mnemonik — собственное приложение для тренировки памяти.",
+      "Я Никита, 18-летний разработчик, который превращает идеи в готовые продукты. Я проектирую и создаю мобильные приложения на Flutter, а также сайты, от первого эскиза до релиза.",
+      "Я занимаюсь мнемоникой, а точнее скоростным запоминанием. Именно это вдохновило меня создать Mnemonik, собственное приложение для тренировки памяти.",
     ],
     stats: [
       { value: 18, label: "Лет" },
       { value: 7, label: "Проектов" },
       { value: 4, label: "Языка" },
     ],
-    pathLabel: "02 — Путь",
+    pathLabel: "02 / Путь",
     pathTitle: ["Откуда я иду,", "и куда."],
     path: [
       {
@@ -91,13 +91,13 @@ export const profiles: Record<Locale, Profile> = {
         text: "Двухлетняя магистерская программа по искусственному интеллекту на английском языке.",
       },
     ],
-    mindLabel: "03 — Мышление",
+    mindLabel: "03 / Мышление",
     mindTitle: ["За пределами", "кода."],
     mind: [
       {
         title: "Шахматы",
         value: "~2000 Elo",
-        text: "Расчёт, стратегия и терпение — те же навыки, что ведут к чистой архитектуре.",
+        text: "Расчёт, стратегия и терпение: те же навыки, что ведут к чистой архитектуре.",
       },
       {
         title: "Мнемоника",
@@ -117,10 +117,10 @@ export const profiles: Record<Locale, Profile> = {
       { name: "Немецкий", level: "B2", percent: 75 },
       { name: "Английский", level: "Рабочий уровень", percent: 75 },
     ],
-    workLabel: "04 — Работы",
-    contactLabel: "05 — Контакты",
+    workLabel: "04 / Работы",
+    contactLabel: "05 / Контакты",
     contactTitle: ["Создадим", "что-то вместе."],
-    contactText: "Проект, идея или просто разговор — напишите мне, я быстро отвечу.",
+    contactText: "Проект, идея или просто разговор? Напишите мне, я быстро отвечу.",
     marquee,
   },
   en: {
@@ -132,7 +132,7 @@ export const profiles: Record<Locale, Profile> = {
     viewWork: "Selected work",
     contactMe: "Get in touch",
     scroll: "Scroll",
-    aboutLabel: "01 — About",
+    aboutLabel: "01 / About",
     aboutTitle: ["Precision of memory.", "Speed of code."],
     story: [
       "I'm Nikita, an 18-year-old developer who turns ideas into finished products. I design and build mobile apps on Flutter as well as websites, from the first sketch to release.",
@@ -143,7 +143,7 @@ export const profiles: Record<Locale, Profile> = {
       { value: 7, label: "Projects shipped" },
       { value: 4, label: "Languages" },
     ],
-    pathLabel: "02 — Path",
+    pathLabel: "02 / Path",
     pathTitle: ["Where I come from,", "where I'm going."],
     path: [
       {
@@ -172,7 +172,7 @@ export const profiles: Record<Locale, Profile> = {
         text: "A two-year, English-taught master's programme in AI.",
       },
     ],
-    mindLabel: "03 — Mind",
+    mindLabel: "03 / Mind",
     mindTitle: ["Beyond", "the code."],
     mind: [
       {
@@ -198,8 +198,8 @@ export const profiles: Record<Locale, Profile> = {
       { name: "German", level: "B2", percent: 75 },
       { name: "English", level: "Professional", percent: 75 },
     ],
-    workLabel: "04 — Work",
-    contactLabel: "05 — Contact",
+    workLabel: "04 / Work",
+    contactLabel: "05 / Contact",
     contactTitle: ["Let's build", "something."],
     contactText:
       "A project, an idea or just a conversation: write to me and I'll answer quickly.",
@@ -214,7 +214,7 @@ export const profiles: Record<Locale, Profile> = {
     viewWork: "Ausgewählte Arbeiten",
     contactMe: "Kontakt aufnehmen",
     scroll: "Scrollen",
-    aboutLabel: "01 — Über mich",
+    aboutLabel: "01 / Über mich",
     aboutTitle: ["Präzision des Gedächtnisses.", "Tempo im Code."],
     story: [
       "Ich bin Nikita, ein 18-jähriger Entwickler, der Ideen in fertige Produkte verwandelt. Ich konzipiere und entwickle Mobile Apps mit Flutter und auch Websites, von der ersten Skizze bis zum Release.",
@@ -225,7 +225,7 @@ export const profiles: Record<Locale, Profile> = {
       { value: 7, label: "Projekte" },
       { value: 4, label: "Sprachen" },
     ],
-    pathLabel: "02 — Weg",
+    pathLabel: "02 / Weg",
     pathTitle: ["Woher ich komme,", "wohin ich gehe."],
     path: [
       {
@@ -254,7 +254,7 @@ export const profiles: Record<Locale, Profile> = {
         text: "Ein zweijähriger, englischsprachiger Master in KI.",
       },
     ],
-    mindLabel: "03 — Denken",
+    mindLabel: "03 / Denken",
     mindTitle: ["Jenseits", "des Codes."],
     mind: [
       {
@@ -280,8 +280,8 @@ export const profiles: Record<Locale, Profile> = {
       { name: "Deutsch", level: "B2", percent: 75 },
       { name: "Englisch", level: "Verhandlungssicher", percent: 75 },
     ],
-    workLabel: "04 — Arbeiten",
-    contactLabel: "05 — Kontakt",
+    workLabel: "04 / Arbeiten",
+    contactLabel: "05 / Kontakt",
     contactTitle: ["Lass uns etwas", "bauen."],
     contactText:
       "Ein Projekt, eine Idee oder einfach ein Gespräch: Schreib mir, ich antworte schnell.",
@@ -296,7 +296,7 @@ export const profiles: Record<Locale, Profile> = {
     viewWork: "Мої роботи",
     contactMe: "Зв'язатися",
     scroll: "Гортайте",
-    aboutLabel: "01 — Про мене",
+    aboutLabel: "01 / Про мене",
     aboutTitle: ["Точність пам'яті.", "Швидкість коду."],
     story: [
       "Я Нікіта, 18-річний розробник, який перетворює ідеї на готові продукти. Я проєктую та створюю мобільні застосунки на Flutter, а також сайти, від першого ескізу до релізу.",
@@ -307,7 +307,7 @@ export const profiles: Record<Locale, Profile> = {
       { value: 7, label: "Проєктів" },
       { value: 4, label: "Мови" },
     ],
-    pathLabel: "02 — Шлях",
+    pathLabel: "02 / Шлях",
     pathTitle: ["Звідки я йду,", "і куди."],
     path: [
       {
@@ -336,7 +336,7 @@ export const profiles: Record<Locale, Profile> = {
         text: "Дворічна магістерська програма зі штучного інтелекту англійською мовою.",
       },
     ],
-    mindLabel: "03 — Мислення",
+    mindLabel: "03 / Мислення",
     mindTitle: ["Поза", "кодом."],
     mind: [
       {
@@ -362,8 +362,8 @@ export const profiles: Record<Locale, Profile> = {
       { name: "Німецька", level: "B2", percent: 75 },
       { name: "Англійська", level: "Робочий рівень", percent: 75 },
     ],
-    workLabel: "04 — Роботи",
-    contactLabel: "05 — Контакти",
+    workLabel: "04 / Роботи",
+    contactLabel: "05 / Контакти",
     contactTitle: ["Створімо", "щось разом."],
     contactText:
       "Проєкт, ідея чи просто розмова: напишіть мені, я швидко відповім.",

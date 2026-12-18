@@ -116,7 +116,7 @@ const flipToFocus: Translations["projects"]["items"]["flip-to-focus"] = {
 const autohaus: Translations["projects"]["items"]["autohaus"] = {
   description: "Eine kinoreife Landing Page für ein Luxus-Autohaus in München.",
   longDescription:
-    "Autohaus ist eine Premium-Website für ein exklusives Münchner Autohaus. Dunkle Luxus-Ästhetik, Gold-Akzente, Parallax-Hero, sanftes Lenis-Scrolling, animierte Statistiken, Marken-Marquee, kuratierte Fahrzeugkarten und ein Kontaktformular — alles mit semantischem HTML und Tailwind CSS, vollständig responsiv von Mobile bis Desktop.",
+    "Autohaus ist eine Premium-Website für ein exklusives Münchner Autohaus. Dunkle Luxus-Ästhetik, Gold-Akzente, Parallax-Hero, sanftes Lenis-Scrolling, animierte Statistiken, Marken-Marquee, kuratierte Fahrzeugkarten und ein Kontaktformular. Alles mit semantischem HTML und Tailwind CSS, vollständig responsiv von Mobile bis Desktop.",
   highlights: [
     "Kinoreifer Hero mit Parallax-Layern & animierten Zählern",
     "Sanftes Lenis-Scroll & Scroll-Reveal-Animationen",
@@ -168,7 +168,7 @@ export const de: Translations = {
     label: "Arbeit",
     title: "Ausgewählte Projekte",
     intro:
-      "Flutter-Apps und Websites, die ich designed und gebaut habe — von Gedächtnistraining und Lebensbalance bis zu Luxus-Landing-Pages und Fokus-Timern. Jedes Projekt ist mit Liebe zum Detail umgesetzt.",
+      "Flutter-Apps und Websites, die ich designed und gebaut habe, von Gedächtnistraining und Lebensbalance bis zu Luxus-Landing-Pages und Fokus-Timern. Jedes Projekt ist mit Liebe zum Detail umgesetzt.",
     items: {
       mnemonik,
       "zero-draft": zeroDraft,

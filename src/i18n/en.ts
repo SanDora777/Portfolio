@@ -115,7 +115,7 @@ const flipToFocus: Translations["projects"]["items"]["flip-to-focus"] = {
 const autohaus: Translations["projects"]["items"]["autohaus"] = {
   description: "A cinematic luxury car dealership landing page in Munich.",
   longDescription:
-    "Autohaus is a premium static website for an exclusive Munich dealership. Dark luxury aesthetics, gold accents, parallax hero imagery, smooth Lenis scrolling, animated stats, a brand marquee, curated vehicle inventory cards, and a contact booking form — all built with semantic HTML and Tailwind CSS, fully responsive from mobile to desktop.",
+    "Autohaus is a premium static website for an exclusive Munich dealership. Dark luxury aesthetics, gold accents, parallax hero imagery, smooth Lenis scrolling, animated stats, a brand marquee, curated vehicle inventory cards, and a contact booking form. All built with semantic HTML and Tailwind CSS, fully responsive from mobile to desktop.",
   highlights: [
     "Cinematic hero with parallax layers & animated counters",
     "Smooth Lenis scroll & scroll-triggered reveal animations",
@@ -167,7 +167,7 @@ export const en: Translations = {
     label: "Work",
     title: "Selected projects",
     intro:
-      "Flutter apps and websites I designed and built — from memory training and life balance to luxury landing pages and focus timers. Each project is crafted with attention to detail.",
+      "Flutter apps and websites I designed and built, from memory training and life balance to luxury landing pages and focus timers. Each project is crafted with attention to detail.",
     items: {
       mnemonik,
       "zero-draft": zeroDraft,
