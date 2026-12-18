@@ -54,7 +54,7 @@ export const profiles: Record<Locale, Profile> = {
     aboutLabel: "01 — Обо мне",
     aboutTitle: ["Точность памяти.", "Скорость кода."],
     story: [
-      "Я Никита, 18-летний разработчик, который превращает идеи в готовые продукты. Я спроектировал и выпустил шесть приложений на Flutter и премиальный сайт — от первого эскиза до релиза.",
+      "Я Никита, 18-летний разработчик, который превращает идеи в готовые продукты. Я проектирую и создаю мобильные приложения на Flutter, а также сайты — от первого эскиза до релиза.",
       "Я занимаюсь мнемоникой, а точнее скоростным запоминанием. Именно это вдохновило меня создать Mnemonik — собственное приложение для тренировки памяти.",
       "Вне экрана я играю в шахматы. Я легко нахожу контакт, и это помогает понимать, что на самом деле нужно пользователям.",
     ],
@@ -68,13 +68,13 @@ export const profiles: Record<Locale, Profile> = {
     path: [
       {
         when: "Школа",
-        title: "Украинская школа, 11 классов",
-        text: "Окончил все 11 классов украинской школы.",
+        title: "Украинская школа",
+        text: "Полное общее среднее образование.",
       },
       {
         when: "Школа",
         title: "Немецкая школа",
-        text: "Окончил обычную немецкую школу с обучением полностью на немецком. Немецкий на уровне B2.",
+        text: "Окончил немецкую школу.",
       },
       {
         when: "Сейчас",
@@ -136,7 +136,7 @@ export const profiles: Record<Locale, Profile> = {
     aboutLabel: "01 — About",
     aboutTitle: ["Precision of memory.", "Speed of code."],
     story: [
-      "I'm Nikita, an 18-year-old developer who turns ideas into finished products. I've designed and shipped six Flutter apps and a premium website, from the first sketch to release.",
+      "I'm Nikita, an 18-year-old developer who turns ideas into finished products. I design and build mobile apps on Flutter as well as websites, from the first sketch to release.",
       "I'm into mnemonics, specifically speed memorization. That discipline inspired Mnemonik, my own app for training memory.",
       "Away from the screen I play chess. I connect with people easily, and that helps me understand what users actually need.",
     ],
@@ -150,13 +150,13 @@ export const profiles: Record<Locale, Profile> = {
     path: [
       {
         when: "School",
-        title: "Ukrainian school, 11 grades",
-        text: "Completed all 11 grades of a Ukrainian school."
+        title: "Ukrainian school",
+        text: "Complete secondary education."
       },
       {
         when: "School",
         title: "German school",
-        text: "Graduated from a regular German school, taught fully in German. German at B2."
+        text: "Graduated from a German school."
       },
       {
         when: "Now",
@@ -219,7 +219,7 @@ export const profiles: Record<Locale, Profile> = {
     aboutLabel: "01 — Über mich",
     aboutTitle: ["Präzision des Gedächtnisses.", "Tempo im Code."],
     story: [
-      "Ich bin Nikita, ein 18-jähriger Entwickler, der Ideen in fertige Produkte verwandelt. Ich habe sechs Flutter-Apps und eine Premium-Website konzipiert und veröffentlicht, von der ersten Skizze bis zum Release.",
+      "Ich bin Nikita, ein 18-jähriger Entwickler, der Ideen in fertige Produkte verwandelt. Ich konzipiere und entwickle Mobile Apps mit Flutter und auch Websites, von der ersten Skizze bis zum Release.",
       "Ich beschäftige mich mit Mnemotechnik, genauer gesagt mit Schnellmerken. Diese Disziplin hat mich zu Mnemonik inspiriert, meiner eigenen App für Gedächtnistraining.",
       "Abseits des Bildschirms spiele ich Schach. Ich finde leicht Kontakt zu Menschen, und das hilft mir zu verstehen, was Nutzer wirklich brauchen.",
     ],
@@ -233,13 +233,13 @@ export const profiles: Record<Locale, Profile> = {
     path: [
       {
         when: "Schule",
-        title: "Ukrainische Schule, 11 Klassen",
-        text: "Alle 11 Klassen an einer ukrainischen Schule abgeschlossen."
+        title: "Ukrainische Schule",
+        text: "Vollständige Sekundarbildung."
       },
       {
         when: "Schule",
         title: "Deutsche Schule",
-        text: "Abschluss an einer regulären deutschen Schule, Unterricht komplett auf Deutsch. Deutsch auf B2."
+        text: "Abschluss an einer deutschen Schule."
       },
       {
         when: "Jetzt",
@@ -302,7 +302,7 @@ export const profiles: Record<Locale, Profile> = {
     aboutLabel: "01 — Про мене",
     aboutTitle: ["Точність пам'яті.", "Швидкість коду."],
     story: [
-      "Я Нікіта, 18-річний розробник, який перетворює ідеї на готові продукти. Я спроєктував і випустив шість застосунків на Flutter та преміальний сайт, від першого ескізу до релізу.",
+      "Я Нікіта, 18-річний розробник, який перетворює ідеї на готові продукти. Я проєктую та створюю мобільні застосунки на Flutter, а також сайти, від першого ескізу до релізу.",
       "Я займаюся мнемонікою, а точніше швидкісним запам'ятовуванням. Саме це надихнуло мене створити Mnemonik, власний застосунок для тренування пам'яті.",
       "Поза екраном я граю в шахи. Я легко знаходжу контакт, і це допомагає розуміти, що насправді потрібно користувачам.",
     ],
@@ -316,13 +316,13 @@ export const profiles: Record<Locale, Profile> = {
     path: [
       {
         when: "Школа",
-        title: "Українська школа, 11 класів",
-        text: "Закінчив усі 11 класів української школи."
+        title: "Українська школа",
+        text: "Повна загальна середня освіта."
       },
       {
         when: "Школа",
         title: "Німецька школа",
-        text: "Закінчив звичайну німецьку школу з навчанням повністю німецькою. Німецька на рівні B2."
+        text: "Закінчив німецьку школу."
       },
       {
         when: "Зараз",
