@@ -56,7 +56,6 @@ export const profiles: Record<Locale, Profile> = {
     story: [
       "Я Никита, 18-летний разработчик, который превращает идеи в готовые продукты. Я проектирую и создаю мобильные приложения на Flutter, а также сайты — от первого эскиза до релиза.",
       "Я занимаюсь мнемоникой, а точнее скоростным запоминанием. Именно это вдохновило меня создать Mnemonik — собственное приложение для тренировки памяти.",
-      "Вне экрана я играю в шахматы. Я легко нахожу контакт, и это помогает понимать, что на самом деле нужно пользователям.",
     ],
     stats: [
       { value: 18, label: "Лет" },
@@ -138,7 +137,6 @@ export const profiles: Record<Locale, Profile> = {
     story: [
       "I'm Nikita, an 18-year-old developer who turns ideas into finished products. I design and build mobile apps on Flutter as well as websites, from the first sketch to release.",
       "I'm into mnemonics, specifically speed memorization. That discipline inspired Mnemonik, my own app for training memory.",
-      "Away from the screen I play chess. I connect with people easily, and that helps me understand what users actually need.",
     ],
     stats: [
       { value: 18, label: "Years old" },
@@ -221,7 +219,6 @@ export const profiles: Record<Locale, Profile> = {
     story: [
       "Ich bin Nikita, ein 18-jähriger Entwickler, der Ideen in fertige Produkte verwandelt. Ich konzipiere und entwickle Mobile Apps mit Flutter und auch Websites, von der ersten Skizze bis zum Release.",
       "Ich beschäftige mich mit Mnemotechnik, genauer gesagt mit Schnellmerken. Diese Disziplin hat mich zu Mnemonik inspiriert, meiner eigenen App für Gedächtnistraining.",
-      "Abseits des Bildschirms spiele ich Schach. Ich finde leicht Kontakt zu Menschen, und das hilft mir zu verstehen, was Nutzer wirklich brauchen.",
     ],
     stats: [
       { value: 18, label: "Jahre alt" },
@@ -304,7 +301,6 @@ export const profiles: Record<Locale, Profile> = {
     story: [
       "Я Нікіта, 18-річний розробник, який перетворює ідеї на готові продукти. Я проєктую та створюю мобільні застосунки на Flutter, а також сайти, від першого ескізу до релізу.",
       "Я займаюся мнемонікою, а точніше швидкісним запам'ятовуванням. Саме це надихнуло мене створити Mnemonik, власний застосунок для тренування пам'яті.",
-      "Поза екраном я граю в шахи. Я легко знаходжу контакт, і це допомагає розуміти, що насправді потрібно користувачам.",
     ],
     stats: [
       { value: 18, label: "Років" },
