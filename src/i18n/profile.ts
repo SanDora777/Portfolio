@@ -102,8 +102,8 @@ export const profiles: Record<Locale, Profile> = {
       },
       {
         title: "Мнемоника",
-        value: "Быстрая память",
-        text: "Скоростное запоминание чисел и информации: ежедневная тренировка концентрации и внимания.",
+        value: "1000 знаков π",
+        text: "Сотни цифр на скорость, 1000 знаков числа π и все 146 статей Основного закона Германии наизусть.",
       },
       {
         title: "Люди",
@@ -184,8 +184,8 @@ export const profiles: Record<Locale, Profile> = {
       },
       {
         title: "Mnemonics",
-        value: "Speed memory",
-        text: "Speed memorization of numbers and information: a daily workout for focus and attention.",
+        value: "1,000 digits of π",
+        text: "Hundreds of digits memorized at speed, 1,000 digits of π and all 146 articles of the German Basic Law by heart.",
       },
       {
         title: "People",
@@ -267,8 +267,8 @@ export const profiles: Record<Locale, Profile> = {
       },
       {
         title: "Mnemotechnik",
-        value: "Schnellmerken",
-        text: "Schnelles Merken von Zahlen und Informationen: tägliches Training für Fokus und Aufmerksamkeit.",
+        value: "1.000 Stellen von π",
+        text: "Hunderte Ziffern im Schnellmerken, 1.000 Stellen von π und alle 146 Artikel des Grundgesetzes auswendig.",
       },
       {
         title: "Menschen",
@@ -350,8 +350,8 @@ export const profiles: Record<Locale, Profile> = {
       },
       {
         title: "Мнемоніка",
-        value: "Швидка пам'ять",
-        text: "Швидкісне запам'ятовування чисел та інформації: щоденне тренування концентрації та уваги.",
+        value: "1000 знаків π",
+        text: "Сотні цифр на швидкість, 1000 знаків числа π та всі 146 статей Основного закону Німеччини напам'ять.",
       },
       {
         title: "Люди",
