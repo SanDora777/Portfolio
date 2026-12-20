@@ -45,7 +45,7 @@ export const profiles: Record<Locale, Profile> = {
   ru: {
     role: "Разработчик и мнемонист",
     heroLead:
-      "Мне 18. Я создаю мобильные приложения и сайты с той же концентрацией, с которой играю в шахматы и тренируюсь в скоростном запоминании.",
+      "Мне 18. Я создаю мобильные приложения на Flutter с помощью AI и занимаюсь мнемотехникой: 1000 цифр и сотни картинок за считанные минуты.",
     available: "Открыт к проектам и сотрудничеству",
     meta: ["Портфолио", "2026", "Flutter · Web · AI"],
     viewWork: "Мои работы",
@@ -54,8 +54,9 @@ export const profiles: Record<Locale, Profile> = {
     aboutLabel: "01 / Обо мне",
     aboutTitle: ["Точность памяти.", "Скорость кода."],
     story: [
-      "Я Никита, 18-летний разработчик, который превращает идеи в готовые продукты. Я проектирую и создаю мобильные приложения на Flutter, а также сайты, от первого эскиза до релиза.",
-      "Я занимаюсь мнемоникой, а точнее скоростным запоминанием. Именно это вдохновило меня создать Mnemonik, собственное приложение для тренировки памяти.",
+      "Я Никита, 18-летний разработчик. Я создаю мобильные приложения на Flutter, активно используя AI, от первой идеи до релиза.",
+      "Моя главная сила: мнемотехника. Я могу запомнить 1000 цифр и сотни картинок за считанные минуты. Благодаря этому навыку я выучил все 146 статей Основного закона Германии.",
+      "Все эти знания я хочу передать в своём приложении Mnemonik и создать по-настоящему сильный тренажёр памяти.",
     ],
     stats: [
       { value: 18, label: "Лет" },
@@ -96,13 +97,13 @@ export const profiles: Record<Locale, Profile> = {
     mind: [
       {
         title: "Шахматы",
-        value: "~2000 Elo",
-        text: "Расчёт, стратегия и терпение: те же навыки, что ведут к чистой архитектуре.",
+        value: "2100 Chess.com",
+        text: "Рейтинг 2100 на Chess.com. Расчёт, стратегия и терпение каждый день.",
       },
       {
         title: "Мнемоника",
         value: "1000 знаков π",
-        text: "Сотни цифр на скорость, 1000 знаков числа π и все 146 статей Основного закона Германии наизусть.",
+        text: "1000 цифр и сотни картинок за считанные минуты. Все 146 статей Основного закона Германии наизусть.",
       },
       {
         title: "Люди",
@@ -126,7 +127,7 @@ export const profiles: Record<Locale, Profile> = {
   en: {
     role: "Developer & memory athlete",
     heroLead:
-      "I'm 18. I build mobile apps and websites with the same focus I bring to the chessboard and to speed memorization.",
+      "I'm 18. I build mobile apps with Flutter and AI, and I practice mnemonics: 1,000 digits and hundreds of images in a matter of minutes.",
     available: "Open to projects & collaboration",
     meta: ["Portfolio", "2026", "Flutter · Web · AI"],
     viewWork: "Selected work",
@@ -135,8 +136,9 @@ export const profiles: Record<Locale, Profile> = {
     aboutLabel: "01 / About",
     aboutTitle: ["Precision of memory.", "Speed of code."],
     story: [
-      "I'm Nikita, an 18-year-old developer who turns ideas into finished products. I design and build mobile apps on Flutter as well as websites, from the first sketch to release.",
-      "I'm into mnemonics, specifically speed memorization. That discipline inspired Mnemonik, my own app for training memory.",
+      "I'm Nikita, an 18-year-old developer. I build mobile apps with Flutter, using AI throughout, from the first idea to release.",
+      "My main strength is mnemonics. I can memorize 1,000 digits and hundreds of images in a matter of minutes. With this skill I learned all 146 articles of the German Basic Law.",
+      "I want to pass all of this knowledge on through my app Mnemonik and build a truly great memory trainer.",
     ],
     stats: [
       { value: 18, label: "Years old" },
@@ -177,13 +179,13 @@ export const profiles: Record<Locale, Profile> = {
     mind: [
       {
         title: "Chess",
-        value: "~2000 Elo",
-        text: "Calculation, strategy and patience: the same skills that lead to clean architecture.",
+        value: "2100 Chess.com",
+        text: "Rated 2100 on Chess.com. Calculation, strategy and patience every day.",
       },
       {
         title: "Mnemonics",
         value: "1,000 digits of π",
-        text: "Hundreds of digits memorized at speed, 1,000 digits of π and all 146 articles of the German Basic Law by heart.",
+        text: "1,000 digits and hundreds of images in a matter of minutes. All 146 articles of the German Basic Law by heart.",
       },
       {
         title: "People",
@@ -208,7 +210,7 @@ export const profiles: Record<Locale, Profile> = {
   de: {
     role: "Entwickler & Gedächtnissportler",
     heroLead:
-      "Ich bin 18. Ich entwickle Mobile Apps und Websites mit demselben Fokus, den ich am Schachbrett und beim Schnellmerken habe.",
+      "Ich bin 18. Ich entwickle Mobile Apps mit Flutter und KI und beschäftige mich mit Mnemotechnik: 1.000 Ziffern und Hunderte Bilder in wenigen Minuten.",
     available: "Offen für Projekte & Zusammenarbeit",
     meta: ["Portfolio", "2026", "Flutter · Web · KI"],
     viewWork: "Ausgewählte Arbeiten",
@@ -217,8 +219,9 @@ export const profiles: Record<Locale, Profile> = {
     aboutLabel: "01 / Über mich",
     aboutTitle: ["Präzision des Gedächtnisses.", "Tempo im Code."],
     story: [
-      "Ich bin Nikita, ein 18-jähriger Entwickler, der Ideen in fertige Produkte verwandelt. Ich konzipiere und entwickle Mobile Apps mit Flutter und auch Websites, von der ersten Skizze bis zum Release.",
-      "Ich beschäftige mich mit Mnemotechnik, genauer gesagt mit Schnellmerken. Diese Disziplin hat mich zu Mnemonik inspiriert, meiner eigenen App für Gedächtnistraining.",
+      "Ich bin Nikita, ein 18-jähriger Entwickler. Ich entwickle Mobile Apps mit Flutter und setze dabei konsequent auf KI, von der ersten Idee bis zum Release.",
+      "Meine größte Stärke ist die Mnemotechnik. Ich kann mir 1.000 Ziffern und Hunderte Bilder in wenigen Minuten merken. Mit dieser Fähigkeit habe ich alle 146 Artikel des Grundgesetzes gelernt.",
+      "All dieses Wissen möchte ich in meiner App Mnemonik weitergeben und einen wirklich starken Gedächtnistrainer schaffen.",
     ],
     stats: [
       { value: 18, label: "Jahre alt" },
@@ -259,13 +262,13 @@ export const profiles: Record<Locale, Profile> = {
     mind: [
       {
         title: "Schach",
-        value: "~2000 Elo",
-        text: "Berechnung, Strategie und Geduld: dieselben Fähigkeiten, die zu sauberer Architektur führen.",
+        value: "2100 Chess.com",
+        text: "Wertung 2100 auf Chess.com. Berechnung, Strategie und Geduld jeden Tag.",
       },
       {
         title: "Mnemotechnik",
         value: "1.000 Stellen von π",
-        text: "Hunderte Ziffern im Schnellmerken, 1.000 Stellen von π und alle 146 Artikel des Grundgesetzes auswendig.",
+        text: "1.000 Ziffern und Hunderte Bilder in wenigen Minuten. Alle 146 Artikel des Grundgesetzes auswendig.",
       },
       {
         title: "Menschen",
@@ -290,7 +293,7 @@ export const profiles: Record<Locale, Profile> = {
   uk: {
     role: "Розробник і мнемоніст",
     heroLead:
-      "Мені 18. Я створюю мобільні застосунки та сайти з тією ж концентрацією, з якою граю в шахи та тренуюся у швидкісному запам'ятовуванні.",
+      "Мені 18. Я створюю мобільні застосунки на Flutter за допомогою AI та займаюся мнемотехнікою: 1000 цифр і сотні картинок за лічені хвилини.",
     available: "Відкритий до проєктів і співпраці",
     meta: ["Портфоліо", "2026", "Flutter · Web · AI"],
     viewWork: "Мої роботи",
@@ -299,8 +302,9 @@ export const profiles: Record<Locale, Profile> = {
     aboutLabel: "01 / Про мене",
     aboutTitle: ["Точність пам'яті.", "Швидкість коду."],
     story: [
-      "Я Нікіта, 18-річний розробник, який перетворює ідеї на готові продукти. Я проєктую та створюю мобільні застосунки на Flutter, а також сайти, від першого ескізу до релізу.",
-      "Я займаюся мнемонікою, а точніше швидкісним запам'ятовуванням. Саме це надихнуло мене створити Mnemonik, власний застосунок для тренування пам'яті.",
+      "Я Нікіта, 18-річний розробник. Я створюю мобільні застосунки на Flutter, активно використовуючи AI, від першої ідеї до релізу.",
+      "Моя головна сила: мнемотехніка. Я можу запам'ятати 1000 цифр і сотні картинок за лічені хвилини. Завдяки цій навичці я вивчив усі 146 статей Основного закону Німеччини.",
+      "Усі ці знання я хочу передати у своєму застосунку Mnemonik і створити по-справжньому сильний тренажер пам'яті.",
     ],
     stats: [
       { value: 18, label: "Років" },
@@ -341,13 +345,13 @@ export const profiles: Record<Locale, Profile> = {
     mind: [
       {
         title: "Шахи",
-        value: "~2000 Elo",
-        text: "Розрахунок, стратегія і терпіння: ті самі навички, що ведуть до чистої архітектури.",
+        value: "2100 Chess.com",
+        text: "Рейтинг 2100 на Chess.com. Розрахунок, стратегія і терпіння щодня.",
       },
       {
         title: "Мнемоніка",
         value: "1000 знаків π",
-        text: "Сотні цифр на швидкість, 1000 знаків числа π та всі 146 статей Основного закону Німеччини напам'ять.",
+        text: "1000 цифр і сотні картинок за лічені хвилини. Усі 146 статей Основного закону Німеччини напам'ять.",
       },
       {
         title: "Люди",
