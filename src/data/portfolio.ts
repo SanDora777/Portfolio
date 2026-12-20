@@ -40,6 +40,7 @@ export const skills = [
 export const projects: Project[] = [
   {
     id: "mnemonik",
+    link: "https://sandora777.github.io/Mnemonic/",
     title: "Mnemonik",
     subtitle: "Neural Hack",
     tags: ["Flutter", "Firebase", "Dart", "Firestore"],
